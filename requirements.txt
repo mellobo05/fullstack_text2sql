@@ -1,0 +1,8 @@
+transformers
+datasets
+peft
+accelerate
+requests
+torch
+faiss-cpu
+sentence-transformers
